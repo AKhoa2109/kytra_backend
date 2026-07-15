@@ -1,4 +1,4 @@
-package com.ute.kyntra.config.security;
+package com.ute.kyntra.config;
 
 import org.springframework.data.domain.AuditorAware;
 import org.springframework.security.core.Authentication;
